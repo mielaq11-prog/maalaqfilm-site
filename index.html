@@ -1014,20 +1014,19 @@
             if (data._honey) return;
             delete data._honey;
             data._subject = 'طلب جديد من موقع المعلاق للأفلام';
-            data._template = 'table';
             btn.disabled = true; label.textContent = 'جاري الإرسال...';
             status.className = 'text-sm text-center hidden';
             const ctrl = new AbortController();
             const timer = setTimeout(() => ctrl.abort(), 15000);
             try {
-                const res = await fetch('https://formsubmit.co/ajax/mielaq11@gmail.com', {
+                const res = await fetch('https://formspree.io/f/mpprqlbb', {
                     method: 'POST',
                     signal: ctrl.signal,
                     headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
                     body: JSON.stringify(data)
                 });
                 const out = await res.json().catch(() => ({}));
-                if (!res.ok || out.success === 'false' || out.success === false) throw new Error('send failed');
+                if (!res.ok || out.error || out.errors) throw new Error('send failed');
                 status.textContent = 'تم إرسال طلبك بنجاح، سنرد عليك قريبًا.';
                 status.className = 'text-sm text-center text-green-400';
                 form.reset();
