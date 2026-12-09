@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <style>
+        section[id] { scroll-margin-top: 7rem; }
         body {
             font-family: 'Cairo', sans-serif;
             background-color: #080C14;
@@ -97,7 +98,7 @@
     <!-- Top Floating Announcement Bar -->
     <div class="bg-gradient-to-r from-amber-600 via-maalaq-gold to-yellow-600 text-black text-xs font-bold py-1.5 px-4 text-center flex items-center justify-center gap-2 shadow-md">
         <i class="fa-solid fa-sparkles animate-spin"></i>
-        <span>أهلاً بكم في المنصة الرسمية لقناة المعلاق للأفلام! تصفح وشاهد أحدث الأعمال بدقة عالية</span>
+        <span>الموقع الرسمي لقناة المعلاق للأفلام | Maalaq Film</span>
         <i class="fa-solid fa-sparkles"></i>
     </div>
 
@@ -112,8 +113,8 @@
                         <i class="fa-solid fa-film text-black text-xl font-black"></i>
                     </div>
                     <div class="flex flex-col">
-                        <span class="font-black text-xl tracking-wide text-white group-hover:text-maalaq-gold transition-colors">قناة المعلاق</span>
-                        <span class="text-[9px] tracking-widest text-maalaq-gold font-tajawal uppercase font-bold">MAALAQ FILM PRODUCTION</span>
+                        <span class="font-black text-xl tracking-wide text-white group-hover:text-maalaq-gold transition-colors">المعلاق للأفلام</span>
+                        <span class="text-[9px] tracking-widest text-maalaq-gold font-tajawal uppercase font-bold">MAALAQ FILM</span>
                     </div>
                 </a>
 
@@ -133,7 +134,7 @@
                         <i class="fa-solid fa-magnifying-glass"></i>
                     </button>
                     
-                    <button onclick="openEditSiteModal()" class="p-2.5 rounded-xl bg-maalaq-gold/10 border border-maalaq-gold/30 text-maalaq-gold hover:bg-maalaq-gold hover:text-black transition-all flex items-center gap-2 text-xs font-bold" title="محرر المحتوى السريع">
+                    <button onclick="openEditSiteModal()" class="hidden p-2.5 rounded-xl bg-maalaq-gold/10 border border-maalaq-gold/30 text-maalaq-gold hover:bg-maalaq-gold hover:text-black transition-all flex items-center gap-2 text-xs font-bold" title="محرر المحتوى السريع">
                         <i class="fa-solid fa-sliders"></i>
                         <span class="hidden sm:inline">تعديل النصوص</span>
                     </button>
@@ -180,7 +181,8 @@
                     </div>
 
                     <h1 class="font-black text-white leading-tight tracking-normal" id="heroTitle">
-                        <span class="block text-4xl sm:text-6xl gold-gradient-text">قناة المعلاق</span>
+                        <span class="block text-4xl sm:text-6xl gold-gradient-text">المعلاق للأفلام</span>
+                        <span class="block mt-2 text-lg sm:text-2xl font-tajawal font-bold tracking-[0.25em] text-gray-400 uppercase" dir="ltr">Maalaq Film</span>
                     </h1>
 
                     <p class="text-gray-300 text-base sm:text-lg leading-relaxed max-w-2xl font-light" id="heroDescription">
@@ -805,7 +807,7 @@
                         <i class="fa-solid fa-film"></i>
                     </div>
                     <div>
-                        <span class="font-black text-lg text-white block">قناة المعلاق للأفلام</span>
+                        <span class="font-black text-lg text-white block">المعلاق للأفلام</span>
                         <span class="text-xs text-gray-500">منصة إنتاج الأفلام القصيرة والسلاسل الدرامية الكوميدية</span>
                     </div>
                 </div>
@@ -827,7 +829,7 @@
             </div>
 
             <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
-                <p>جميع الحقوق محفوظة © <span id="currentYear">2026</span> قناة المعلاق للأفلام | Maalaq Film</p>
+                <p>جميع الحقوق محفوظة © <span id="currentYear">2026</span> المعلاق للأفلام | Maalaq Film</p>
                 <div class="flex items-center gap-6">
                     <a href="#" class="hover:text-maalaq-gold transition-colors">سياسة الخصوصية</a>
                     <a href="#" class="hover:text-maalaq-gold transition-colors">الشروط والأحكام</a>
@@ -880,7 +882,7 @@
             <div class="space-y-4 text-xs">
                 <div>
                     <label class="block text-gray-300 font-bold mb-1">العنوان الرئيسي للهيرو</label>
-                    <input type="text" id="inputHeroTitle" value="أفلام ومسلسلات قناة المعلاق" class="w-full bg-maalaq-dark border border-white/20 rounded-lg p-2.5 text-white">
+                    <input type="text" id="inputHeroTitle" value="المعلاق للأفلام" class="w-full bg-maalaq-dark border border-white/20 rounded-lg p-2.5 text-white">
                 </div>
 
                 <div>
