@@ -1017,9 +1017,12 @@
             data._template = 'table';
             btn.disabled = true; label.textContent = 'جاري الإرسال...';
             status.className = 'text-sm text-center hidden';
+            const ctrl = new AbortController();
+            const timer = setTimeout(() => ctrl.abort(), 15000);
             try {
                 const res = await fetch('https://formsubmit.co/ajax/mielaq11@gmail.com', {
                     method: 'POST',
+                    signal: ctrl.signal,
                     headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
                     body: JSON.stringify(data)
                 });
@@ -1032,6 +1035,7 @@
                 status.innerHTML = 'تعذّر الإرسال الآن. راسلنا مباشرة على <a class="text-maalaq-gold underline" href="mailto:mielaq11@gmail.com">mielaq11@gmail.com</a>';
                 status.className = 'text-sm text-center text-red-400';
             } finally {
+                clearTimeout(timer);
                 btn.disabled = false; label.textContent = 'إرسال الطلب الآن';
             }
         }
